@@ -41,7 +41,7 @@ The platform serves as a bridge between traditional financial assets and blockch
 ### Development Tools
 - Clarinet (Clarity development tool)
 - Docker and Docker Compose (optional, for containerized development)
-- VS Code or similar IDE with TypeScript support
+- Code editor with TypeScript support
 
 ### Blockchain Development
 ```bash

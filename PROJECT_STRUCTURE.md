@@ -3,9 +3,6 @@
 ## Directory Tree
 ```
 TokenBricks/
-├── .git/                    # Git repository
-├── .kiro/                   # Kiro IDE configuration
-├── .vscode/                 # VS Code configuration
 ├── contracts/               # Clarity smart contracts
 │   └── .gitkeep            # Directory placeholder with documentation
 ├── backend/                 # NestJS API server
@@ -25,6 +22,7 @@ TokenBricks/
 ├── docker-compose.yml      # Docker development environment
 ├── LICENSE                 # MIT License
 ├── package.json            # Root workspace configuration
+├── PROJECT_STRUCTURE.md    # Project structure documentation
 ├── README.md               # Project documentation
 └── tsconfig.json           # TypeScript configuration
 ```
