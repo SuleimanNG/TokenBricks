@@ -101,6 +101,9 @@ augment/
 .augment/
 *.augment.*
 
+# Kiro IDE files (keep local only)
+.kiro/
+
 # Documentation and planning materials (except README)
 docs/prd/
 *.prd.md
