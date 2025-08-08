@@ -1,0 +1,30 @@
+# NestJS Backend API Directory
+
+This directory contains the NestJS backend application with the following structure:
+
+```
+backend/
+├── src/
+│   ├── modules/
+│   │   ├── auth/         # Authentication & authorization
+│   │   ├── assets/       # Asset tokenization module
+│   │   ├── investors/    # Investor management
+│   │   ├── issuers/      # Issuer portal functionality
+│   │   ├── compliance/   # Compliance engine
+│   │   ├── automation/   # Smart contract automation
+│   │   └── integration/  # API & webhook handlers
+│   ├── common/           # Shared utilities, guards, decorators
+│   ├── database/         # Prisma schema and migrations
+│   └── config/           # Configuration files
+├── prisma/               # Database schema and migrations
+└── test/                 # Unit and integration tests
+```
+
+Development commands:
+```bash
+npm install
+npm run dev
+npm run build
+npx prisma migrate dev
+npx prisma generate
+```

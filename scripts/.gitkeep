@@ -1,0 +1,10 @@
+# Deployment and Utility Scripts Directory
+
+This directory contains deployment and utility scripts:
+
+- Deployment automation scripts
+- Database migration scripts
+- Smart contract deployment scripts
+- Environment setup scripts
+- CI/CD pipeline scripts
+- Utility and maintenance scripts

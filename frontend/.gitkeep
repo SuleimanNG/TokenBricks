@@ -1,0 +1,27 @@
+# Next.js Frontend Application Directory
+
+This directory contains the Next.js frontend application with the following structure:
+
+```
+frontend/
+├── src/
+│   ├── app/              # Next.js app router pages
+│   ├── components/       # Reusable UI components
+│   │   ├── ui/           # Base UI components (Radix UI)
+│   │   ├── forms/        # Form components
+│   │   └── charts/       # Data visualization components
+│   ├── hooks/            # Custom React hooks
+│   ├── lib/              # Utilities and configurations
+│   ├── stores/           # Zustand state management
+│   └── types/            # TypeScript type definitions
+├── public/               # Static assets
+└── styles/               # Global styles and Tailwind config
+```
+
+Development commands:
+```bash
+npm install
+npm run dev
+npm run build
+npm start
+```

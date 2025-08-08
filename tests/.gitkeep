@@ -1,0 +1,14 @@
+# Integration Tests Directory
+
+This directory contains cross-service integration tests:
+
+- End-to-end workflow tests
+- Smart contract integration tests
+- API integration tests
+- Performance tests
+- Security tests
+
+Run integration tests:
+```bash
+npm run test:integration
+```
